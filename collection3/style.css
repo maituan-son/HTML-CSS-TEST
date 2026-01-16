@@ -178,6 +178,7 @@ body {
 height: 385px;
     right: 100px;
     top: 200px;
+    margin-right: -90px;
 }
 
 .img-2 {
@@ -185,6 +186,7 @@ height: 385px;
 height: 257px;
     left: 113px;
     top: 242px;
+       margin-left: -80px;
 }
 
 .img-3 {
@@ -200,6 +202,7 @@ height: 257px;
 height: 363px;
     left: 100px;
     top: 678px;
+    margin-left: -90px;
 }
 
 /* Tablet Responsive (768px - 1024px) */
