@@ -1,0 +1,409 @@
+/* CSS Variables */
+:root {
+    --background: #FFF9F5;
+    --text-color: #462B20;
+    --line-color: #F3EAE5;
+}
+
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: var(--background);
+    color: var(--text-color);
+    overflow-x: hidden;
+    max-width: 1920px;
+}
+
+/* Main Section */
+.wedding-section {
+    background-color: var(--background);
+    min-height: 100vh;
+    padding: 32px 20px 80px;
+    position: relative;
+}
+
+/* Header */
+.header-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 24px;
+    margin-bottom: 112px;
+    position: relative;
+    max-width: 1728px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.header-text {
+    font-family: 'Instrument Serif', serif;
+    font-size: 20px;
+    font-style: italic;
+    line-height: 24px;
+    color: var(--text-color);
+    opacity: 0.85;
+    text-align: center;
+    white-space: nowrap;
+}
+
+.divider-line {
+    height: 1px;
+    background-color: var(--line-color);
+    flex: 1;
+    min-width: 100px;
+}
+
+/* Content Wrapper */
+.content-wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 56px;
+    max-width: 1200px;
+    margin: 0 auto;
+    position: relative;
+    z-index: 2;
+}
+
+/* Service Block */
+.service-block {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 32px;
+    max-width: 636px;
+}
+
+.service-title {
+    font-family: 'Instrument Serif', serif;
+    font-size: 58px;
+    font-weight: 400;
+    line-height: 61px;
+    letter-spacing: -1px;
+    color: var(--text-color);
+    text-align: center;
+}
+
+.service-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    width: 100%;
+}
+
+/* Service Tags */
+.service-tags {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.tag {
+    font-family: 'Instrument Serif', serif;
+    font-size: 20px;
+    line-height: 24px;
+    color: var(--text-color);
+    white-space: nowrap;
+}
+
+.tag-active {
+    opacity: 1;
+}
+
+.tag-inactive {
+    opacity: 0.4;
+}
+
+.tag-divider {
+    width: 1px;
+    height: 29px;
+    background-color: var(--line-color);
+    transform: rotate(90deg);
+}
+
+/* Service Description */
+.service-description {
+    font-family: 'Inter', sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 25px;
+    color: var(--text-color);
+    opacity: 0.85;
+    text-align: center;
+    max-width: 618px;
+}
+
+.service-description-wide {
+    max-width: 636px;
+}
+
+.service-description-medium {
+    max-width: 628px;
+}
+
+/* Section Divider */
+.section-divider {
+    width: 160px;
+    height: 1px;
+    background-color: var(--line-color);
+}
+
+/* Images */
+.image-container {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 1;
+}
+
+.img {
+    position: absolute;
+    object-fit: cover;
+}
+
+.img-1 {
+    width: 274px;
+height: 385px;
+    right: 100px;
+    top: 200px;
+}
+
+.img-2 {
+    width: 183px;
+height: 257px;
+    left: 113px;
+    top: 242px;
+}
+
+.img-3 {
+
+  width: 183px;
+height: 257px;
+    right: 113px;
+    top: 742px;
+}
+
+.img-4 {
+    width: 253px;
+height: 363px;
+    left: 100px;
+    top: 678px;
+}
+
+/* Tablet Responsive (768px - 1024px) */
+@media (max-width: 1024px) {
+    .wedding-section {
+        padding: 32px 40px 60px;
+    }
+
+    .header-container {
+        margin-bottom: 80px;
+    }
+
+    .header-text {
+        font-size: 18px;
+    }
+
+    .service-title {
+        font-size: 48px;
+        line-height: 52px;
+    }
+
+    .service-tags {
+        gap: 12px;
+    }
+
+    .tag {
+        font-size: 18px;
+    }
+
+    .service-description {
+        font-size: 15px;
+        line-height: 23px;
+        max-width: 550px;
+    }
+
+    .service-description-wide,
+    .service-description-medium {
+        max-width: 550px;
+    }
+
+    /* Adjust images for tablet */
+    .img-1 {
+        width: 220px;
+        height: 308px;
+        right: 40px;
+        top: 180px;
+    }
+
+    .img-2 {
+        width: 150px;
+        height: 211px;
+        left: 40px;
+        top: 220px;
+    }
+
+    .img-3 {
+        width: 150px;
+        height: 211px;
+        right: 40px;
+        top: 680px;
+    }
+
+    .img-4 {
+        width: 200px;
+        height: 287px;
+        left: 60px;
+        top: 620px;
+    }
+}
+
+/* Mobile Responsive (max-width: 767px) */
+@media (max-width: 767px) {
+    .wedding-section {
+        padding: 24px 20px 40px;
+    }
+
+    .header-container {
+        flex-direction: column;
+        gap: 12px;
+        margin-bottom: 60px;
+    }
+
+    .header-text {
+        font-size: 16px;
+        line-height: 20px;
+    }
+
+    .divider-line {
+        width: 100%;
+        max-width: 200px;
+    }
+
+    .content-wrapper {
+        gap: 40px;
+    }
+
+    .service-block {
+        gap: 24px;
+    }
+
+    .service-title {
+        font-size: 32px;
+        line-height: 38px;
+        letter-spacing: -0.5px;
+    }
+
+    .service-content {
+        gap: 16px;
+    }
+
+    .service-tags {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .tag-divider {
+        display: none;
+    }
+
+    .tag {
+        font-size: 16px;
+        text-align: center;
+    }
+
+    .service-description,
+    .service-description-wide,
+    .service-description-medium {
+        font-size: 14px;
+        line-height: 22px;
+        max-width: 100%;
+        padding: 0 10px;
+    }
+
+    .section-divider {
+        width: 100px;
+    }
+
+    /* Hide images on mobile */
+    .img {
+        display: none;
+    }
+}
+
+/* Small Mobile (max-width: 480px) */
+@media (max-width: 480px) {
+    .service-title {
+        font-size: 28px;
+        line-height: 34px;
+    }
+
+    .tag {
+        font-size: 15px;
+    }
+
+    .service-description,
+    .service-description-wide,
+    .service-description-medium {
+        font-size: 13px;
+        line-height: 20px;
+    }
+}
+
+/* Large Desktop (min-width: 1440px) */
+@media (min-width: 1440px) {
+    .wedding-section {
+        padding: 32px 100px 100px;
+    }
+
+    .img-1 {
+        right: 150px;
+        top: 200px;
+    }
+
+    .img-2 {
+        left: 150px;
+        top: 242px;
+    }
+
+    .img-3 {
+        right: 150px;
+        top: 742px;
+    }
+
+    .img-4 {
+        left: 200px;
+        top: 678px;
+    }
+}
+
+/* Extra Large Desktop (min-width: 1920px) */
+@media (min-width: 1920px) {
+    .img-1 {
+        right: 300px;
+    }
+
+    .img-2 {
+        left: 300px;
+    }
+
+    .img-3 {
+        right: 300px;
+    }
+
+    .img-4 {
+        left: 350px;
+    }
+}
